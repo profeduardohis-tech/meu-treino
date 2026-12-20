@@ -1,18 +1,12 @@
 {
-  "background_color": "#ffffff",
-  "dir": "ltr",
-  "display": "standalone",
-  "name": "Treino Herik",
-  "orientation": "any",
-  "scope": "/",
-  "short_name": "Treino Herik",
-  "start_url": "/",
-  "theme_color": "#0b1120"
-{
   "name": "Herik Fit — Treino ABCDE",
   "short_name": "Herik Fit",
+  "dir": "ltr",
+  "lang": "pt-BR",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
+  "orientation": "any",
   "background_color": "#000000",
   "theme_color": "#000000",
   "icons": [
@@ -23,10 +17,11 @@
       "purpose": "any"
     },
     {
-      "src": "icon-512.png",
+      "src": "icon-512.svg",
       "sizes": "512x512",
-      "type": "image/png",
+      "type": "image/svg+xml",
       "purpose": "maskable"
     }
   ]
 }
+
